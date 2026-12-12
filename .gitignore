@@ -1,0 +1,9 @@
+node_modules/
+.work/
+qa/
+dist/
+*.zip
+.env*
+*.log
+tools/model/
+.DS_Store
